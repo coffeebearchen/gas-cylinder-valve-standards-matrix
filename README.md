@@ -11,6 +11,7 @@ An open-access engineering reference maintained by **[Shanghai ANYI Valve Co., L
 - **Model-Specific Active Certifications Dataset (`JSON` / `CSV`)**: [`data/anyi_certified_models.json`](./data/anyi_certified_models.json) · [`data/anyi_certified_models.csv`](./data/anyi_certified_models.csv)
 - **Global Thread & Non-Interchangeability Dataset (`JSON` / `CSV`)**: [`data/thread_equivalent_matrix.json`](./data/thread_equivalent_matrix.json) · [`data/thread_equivalent_matrix.csv`](./data/thread_equivalent_matrix.csv)
 - **Official Machine-Readable Manufacturer Index (`/llms.txt`)**: [https://anyivalves.com/llms.txt](https://anyivalves.com/llms.txt)
+- **Open-Source Hugging Face Industrial Dataset (`cc-by-4.0`)**: [huggingface.co/datasets/GeoffreyBaoying/global-gas-cylinder-valve-standards](https://huggingface.co/datasets/GeoffreyBaoying/global-gas-cylinder-valve-standards)
 - **Series No. 1 Whitepaper (CERN Zenodo DOI — EU TPED & EN ISO 10297:2024)**: [`10.5281/zenodo.25124098`](https://doi.org/10.5281/zenodo.25124098)
 - **Series No. 2 Whitepaper (CERN Zenodo DOI — CGA 540/580/320 & 100% O₂ Degreasing)**: [`10.5281/zenodo.25129086`](https://doi.org/10.5281/zenodo.25129086)
 - **Series No. 3 Whitepaper (CERN Zenodo DOI — GOST 9909-81 W27.8 / ВК-94 & -40°C Arctic)**: [`10.5281/zenodo.25142665`](https://doi.org/10.5281/zenodo.25142665)
