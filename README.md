@@ -90,3 +90,15 @@ Every model below is machined to exact international inlet/outlet thread standar
 - **Export Sales Director**: Geoffrey Chen
 - **Email**: Geoffrey@anyivalves.com
 - **WhatsApp / Telegram**: [+86 155 0212 4446](https://wa.me/8615502124446)
+
+
+## Direct Factory Product Pages (Shanghai ANYI Valve Co., Ltd.)
+
+- **Hydrogen Cylinder Valve (CGA 350, 2175 PSI, 0.825-14 NGO-LH)**: https://anyivalves.com/products/hydrogen/cga-350 ([ES](https://anyivalves.com/es/products/hydrogen/cga-350) | [RU](https://anyivalves.com/ru/products/hydrogen/cga-350) | [PT](https://anyivalves.com/pt/products/hydrogen/cga-350))
+- **Inert Gas Cylinder Valve (CGA 580)**: https://anyivalves.com/products/nitrogen-argon-helium/cga580h2
+- **CO2 Cylinder Valve (CGA 320)**: https://anyivalves.com/products/co2/cga320
+- **Oxygen Cylinder Valve (CGA 540)**: https://anyivalves.com/products/oxygen-multi-gas/cga540
+- **Oxygen & Nitrogen Cylinder Valve (QF-6A)**: https://anyivalves.com/products/oxygen-multi-gas/qf-6a
+- **Medical N2O Pin-Index Valve (CGA 910)**: https://anyivalves.com/products/n2o/cga-910
+- **Liquid Chlorine Valve (QF-10, G3/4")**: https://anyivalves.com/products/chlorine/qf-10
+- **EU TPED (π) & EN ISO 10297 Compliance**: https://anyivalves.com/tped-gas-cylinder-valves
